@@ -18,9 +18,7 @@
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JhonataLinux&style=flat-square&color=00D9FF" alt="Profile views" />
-</p>
+
 
 ---
 ## 👨‍💻 Sobre Mim
